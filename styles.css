@@ -42,8 +42,8 @@ h3 { font-size: 1.05rem; line-height: 1.35; color: var(--navy); }
 .section p { margin-top: .5rem; color: var(--muted); line-height: 1.65; }
 .interests { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
 .interests article { border-top: 3px solid #365e91; padding-top: 1rem; }
-.work { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; }
-.work-list article + article { border-top: 1px solid var(--rule); margin-top: 1rem; padding-top: 1rem; }
+.research { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; }
+.research h2 { margin-bottom: 0; }
 .cv { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
 .cv h2 { margin-bottom: .55rem; }
 .cv .actions { margin-top: 0; }
@@ -54,7 +54,7 @@ h3 { font-size: 1.05rem; line-height: 1.35; color: var(--navy); }
   .hero { grid-template-columns: 1fr; gap: 1.8rem; padding-top: 2.8rem; }
   .hero-break { display: none; }
   .portrait { max-width: 410px; }
-  .interests, .work { grid-template-columns: 1fr; gap: 1.2rem; }
+  .interests, .research { grid-template-columns: 1fr; gap: 1.2rem; }
 }
 @media (max-width: 380px) {
   .site-header { align-items: flex-start; flex-direction: column; gap: .65rem; }
